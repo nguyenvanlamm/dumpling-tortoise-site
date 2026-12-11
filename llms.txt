@@ -1,0 +1,23 @@
+# Dumpling Tortoise
+
+> Dumpling Tortoise is a puzzle game for iPhone, coming soon to the App Store. A tortoise runs a riverside dim sum teahouse with a tower of bamboo steamers on its shell. Every shelf you walk over stacks one more steamer on top, so the path you take decides what each guest gets. Your route is the recipe. No ads, no tracking, no account, plays offline.
+
+## How a shift plays
+
+- Shifts last 1½ to 3 minutes. Three cracked cups end one.
+- Walk the shelves: steer the tortoise with your thumb. Each shelf you pass puts its steamer on top of the tower.
+- Match the card: every guest shows the stack they want, bottom to top. Bring it before their patience ring runs out.
+- Keep the cups whole: a guest who leaves cracks a tea cup. Serve the whole shift with fewer cracks for more stars.
+- There is no pick-up button. The rinse rack takes the top steamer off, one pass at a time. The Teapot refills every waiting guest's patience; the Chopsticks pluck any one steamer out of the tower.
+
+## What is in the game
+
+- Sixty shifts across six teahouses up the river: Willow Steps, Lotus Pier, Lantern Bridge, Mill Yard, Rain Terrace and Moon Gate, ten shifts each, with up to three stars per shift.
+- Free to start, no subscription: Willow Steps and Lotus Pier (twenty shifts and both boosters) are free. Upriver Teahouses (forty more shifts) and Shell Lacquers (six shell patterns, just for looks) are one-time purchases. Boosters are never for sale.
+- No ads, no analytics, no account and no network use. Progress stays on the device.
+
+## Pages
+
+- [Home](https://nguyenvanlamm.github.io/dumpling-tortoise-site/): what the game is, how a shift plays, screenshots, purchases and FAQ
+- [Support](https://nguyenvanlamm.github.io/dumpling-tortoise-site/support.html): contact, how to play, purchases and restoring, progress
+- [Privacy Policy](https://nguyenvanlamm.github.io/dumpling-tortoise-site/privacy.html): what the game stores on the device and what it never collects

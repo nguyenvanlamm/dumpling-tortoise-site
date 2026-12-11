@@ -1,0 +1,19 @@
+# Dumpling Tortoise site: all crawlers welcome, including search and AI bots.
+# Note: crawlers only read the host-root robots.txt (https://nguyenvanlamm.github.io/robots.txt);
+# this copy documents the site's intended policy and sitemap.
+User-agent: *
+Allow: /
+
+User-agent: GPTBot
+Allow: /
+
+User-agent: ClaudeBot
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+User-agent: Google-Extended
+Allow: /
+
+Sitemap: https://nguyenvanlamm.github.io/dumpling-tortoise-site/sitemap.xml
